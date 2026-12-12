@@ -1,0 +1,17 @@
+# virtualenvs / caches
+venv/
+__pycache__/
+*.pyc
+
+# large raw dataset (100 wav files, ~86 min of audio) - not redistributed
+data/dataset/
+
+# converted safetensors copy of facebook/wav2vec2-base (~363 MB, rebuilt on demand)
+models/
+
+# checkpoints: ignore everything except the submitted one
+*.pt
+!checkpoint.pt
+
+# SHL's own assignment document - not ours to republish in a public repo
+Spoken Grammar Scoring Assignment (SHL Letter).pdf

@@ -1,0 +1,14 @@
+# Exact versions this pipeline was developed and verified against (CPU, Python 3.10.20).
+torch==2.2.2
+transformers==4.57.6
+av==17.1.0
+soundfile==0.14.0
+scipy==1.15.3
+pandas==2.3.3
+numpy==1.26.4
+
+# Pulled in by transformers / the safetensors conversion path; pinned because the
+# combination matters (see README "Environment notes").
+huggingface_hub==0.36.2
+tokenizers==0.22.2
+safetensors==0.8.0
